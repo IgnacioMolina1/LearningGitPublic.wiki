@@ -3,4 +3,4 @@
 
 **Getting Started on Windows**
 
-* [Instalar bbdd](https://github.com/IgnacioMolina1/LearningGitPublic/wiki)
+* [Instalar bbdd](https://github.com/IgnacioMolina1/LearningGitPublic/wiki/Intalar-BBDD)
